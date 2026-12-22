@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Arisan Gen Z</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="app-sidebar">
+      <div class="sidebar-header">
+        <div class="logo-badge"><i class="fas fa-gift"></i></div>
+        <div class="brand-text"><h2>Arisan Gen Z</h2><span>Simple & Modern 💙</span></div>
+      </div>
+      <nav class="sidebar-menu">
+        <div class="menu-label">Menu Utama</div>
+        <a class="menu-item active" href="#dashboard"><i class="fas fa-home"></i><span>Dashboard</span></a>
+        <a class="menu-item" href="#anggota"><i class="fas fa-user-group"></i><span>Anggota</span></a>
+        <a class="menu-item" href="#arisan"><i class="fas fa-ribbon"></i><span>Arisan</span></a>
+        <a class="menu-item" href="#pembayaran"><i class="fas fa-wallet"></i><span>Pembayaran</span></a>
+        <a class="menu-item" href="#giliran"><i class="fas fa-dice"></i><span>Giliran Arisan</span></a>
+        <div class="menu-label">Analisis & Data</div>
+        <a class="menu-item" href="#riwayat"><i class="fas fa-clock-rotate-left"></i><span>Riwayat</span></a>
+        <a class="menu-item" href="#laporan"><i class="fas fa-chart-pie"></i><span>Laporan</span></a>
+        <div class="menu-label">Sistem</div>
+        <a class="menu-item" href="#pengaturan"><i class="fas fa-gear"></i><span>Pengaturan</span></a>
+      </nav>
+      <div class="sidebar-footer"><div class="user-snippet"><div class="user-avatar">UZ</div><div class="user-info-text"><div class="name">Uza</div><div class="role">Administrator ⚡</div></div></div></div>
+    </aside>
+
+    <main class="app-main" id="dashboard">
+      <header class="app-navbar">
+        <div class="nav-left"><button class="sidebar-toggle-btn" aria-label="Buka menu"><i class="fas fa-bars"></i></button><div class="nav-title"><h1>Dashboard</h1><p>Ringkasan aktivitas arisan kamu</p></div></div>
+        <div class="nav-right"><span class="badge-genz badge-info"><i class="far fa-calendar"></i> Dashboard Arisan</span></div>
+      </header>
+
+      <section class="app-content">
+        <div class="hero-banner">
+          <div style="position:relative;z-index:2">
+            <span class="badge-genz badge-info">WELCOME BACK 👋</span>
+            <h2 style="margin:12px 0 5px">Hi, Uza!</h2>
+            <p>Let's keep the arisan going! 💙</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon"><i class="fas fa-users"></i></div><div class="stat-label">Total Anggota</div><div class="stat-value">24</div><div class="stat-desc">Anggota terdaftar</div></article>
+          <article class="stat-card"><div class="stat-icon"><i class="fas fa-wallet"></i></div><div class="stat-label">Uang Terkumpul</div><div class="stat-value">Rp 12.000.000</div><div class="stat-desc">Dari pembayaran lunas</div></article>
+          <article class="stat-card"><div class="stat-icon"><i class="fas fa-gift"></i></div><div class="stat-label">Arisan Aktif</div><div class="stat-value">3</div><div class="stat-desc">Program sedang berjalan</div></article>
+          <article class="stat-card"><div class="stat-icon"><i class="fas fa-circle-check"></i></div><div class="stat-label">Pembayaran Lunas</div><div class="stat-value">18</div><div class="stat-desc">6 belum lunas</div></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="card-genz">
+            <div class="card-genz-header"><div><div class="card-genz-title"><i class="fas fa-chart-line"></i> Ringkasan Arisan</div><div class="card-genz-subtitle">Pantau kegiatan arisan secara singkat</div></div></div>
+            <div class="summary-list"><div><span>Jumlah anggota aktif</span><strong>22 orang</strong></div><div><span>Program arisan berjalan</span><strong>3 program</strong></div><div><span>Total pembayaran lunas</span><strong>Rp 12.000.000</strong></div><div><span>Pembayaran tertunda</span><strong class="text-warning">6 transaksi</strong></div></div>
+          </section>
+          <section class="card-genz">
+            <div class="card-genz-header"><div><div class="card-genz-title"><i class="fas fa-crown"></i> Giliran Terakhir</div><div class="card-genz-subtitle">Pemenang undian terbaru</div></div><span class="badge-genz badge-warning">Winner 🎉</span></div>
+            <div class="winner-box"><div class="winner-avatar">AN</div><h3>Andini Putri</h3><p>Arisan Bulanan • Putaran ke-4</p><strong>Rp 2.000.000</strong></div>
+          </section>
+        </div>
+        <p class="demo-note">* Ini adalah tampilan HTML statis untuk contoh struktur utama. Angka dan data contoh belum terhubung ke database.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
